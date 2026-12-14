@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kanji Reader 漢字</title>
+<meta name="description" content="Learn to read kanji: radicals, picture stories, words, stories and a daily review. In Indonesian, English and Japanese.">
+<meta name="theme-color" content="#2C4AB0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/home"><span class="brand-k" aria-hidden="true">漢</span><span class="brand-t" id="brandT"></span></a>
+  <div class="top-r">
+    <div class="seg" id="langSeg" role="group" aria-label="Language / Bahasa / 言語">
+      <button type="button" data-act="lang" data-v="id">ID</button>
+      <button type="button" data-act="lang" data-v="en">EN</button>
+      <button type="button" data-act="lang" data-v="ja">日本語</button>
+    </div>
+    <button type="button" class="ibtn" id="gear" data-act="settings">⚙</button>
+  </div>
+</header>
+<nav class="tabs" id="tabs"></nav>
+<main id="main" class="shell"></main>
+<dialog id="sheet"></dialog>
+<div id="toast" role="status" hidden></div>
+<noscript><p style="padding:24px">This app needs JavaScript.</p></noscript>
+
+<!-- data -->
+<script src="js/boot.js"></script>
+<script src="data/vocab.js"></script>
+<script src="data/kanji-base.js"></script>
+<script src="data/why.js"></script>
+<script src="data/pairs.js"></script>
+<script src="data/clues.js"></script>
+<script src="data/stories.js"></script>
+<script src="data/en-words.js"></script>
+<script src="data/parts.js"></script>
+<script src="data/pieces.js"></script>
+<script src="data/mnemonics.js"></script>
+<script src="data/mnemonics-more.js"></script>
+<script src="data/extra.js"></script>
+<!-- text in three languages -->
+<script src="i18n/en.js"></script>
+<script src="i18n/id.js"></script>
+<script src="i18n/ja.js"></script>
+<!-- code -->
+<script src="js/core.js"></script>
+<script src="js/progress.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/views/sheets.js"></script>
+<script src="js/views/home.js"></script>
+<script src="js/views/radicals.js"></script>
+<script src="js/views/kanji.js"></script>
+<script src="js/views/review.js"></script>
+<script src="js/views/read.js"></script>
+<script src="js/views/quiz.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
